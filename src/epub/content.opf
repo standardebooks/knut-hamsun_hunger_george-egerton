@@ -46,6 +46,8 @@
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">Unknown</meta>
 		<meta property="schema:genre">Fiction</meta>
+		<meta id="collection-1" property="belongs-to-collection">Bokklubben World Library</meta>
+		<meta property="collection-type" refines="#collection-1">set</meta>
 		<meta property="schema:abstract">Starvation drives an aspiring writer to the brink of insanity as he struggles to escape extreme poverty, and simultaneously to pursue a woman, in late nineteenth-century Christiania.</meta>
 		<dc:description>
 			&lt;p&gt;&lt;i&gt;Hunger&lt;/i&gt; recounts the physical and mental decline of an aspiring writer struggling to establish himself in late nineteenth-century Christiania. Initially hungry and weeks behind on his rent, the unnamed protagonist becomes increasingly destitute and, as his starvation progresses, increasingly irrational. He tries, often failing, to pawn as many of his remaining possessions as he can spare, down to his coat buttons and old blanket. When the protagonist leaves the cramped lodgings he cannot afford, he sleeps on benches and streets at night; during the day he tries desperately both to acquire any amount of money and to maintain a front of respectability. At the same time, he attempts to compose journalistic and literary works to sell and becomes infatuated with a woman he feels compelled to harass on the street, for whom he coins the nonsense name “Ylajali.”&lt;/p&gt;
